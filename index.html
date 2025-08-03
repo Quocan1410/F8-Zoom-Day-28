@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Music Player</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+            integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="music-player">
+            <!-- Left Panel - Now Playing -->
+            <div class="player-left">
+                <div class="album-art" id="albumArt"></div>
+
+                <div class="song-info">
+                    <h2 id="currentTitle">Chạy ngay đi</h2>
+                    <p id="currentArtist">Sơn Tùng M-TP</p>
+                </div>
+
+                <div class="controls">
+                    <button class="control-btn" id="prevBtn">
+                        <i class="fas fa-step-backward"></i>
+                    </button>
+                    <button class="control-btn" id="loopBtn">
+                        <i class="fas fa-redo"></i>
+                    </button>
+                    <button class="control-btn play-btn" id="playBtn">
+                        <i class="fas fa-play" id="playIcon"></i>
+                    </button>
+                    <button class="control-btn" id="shuffleBtn">
+                        <i class="fas fa-random"></i>
+                    </button>
+                    <button class="control-btn" id="nextBtn">
+                        <i class="fas fa-step-forward"></i>
+                    </button>
+                </div>
+
+                <div class="progress-container">
+                    <input type="range" class="progress-bar" id="progressBar" value="0" min="0" max="100" />
+                </div>
+
+                <audio id="audioPlayer"></audio>
+            </div>
+
+            <!-- Right Panel - Playlist -->
+            <div class="player-right">
+                <h3 class="playlist-header">Playlist</h3>
+                <div class="playlist" id="playlist"></div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
